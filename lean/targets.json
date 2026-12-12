@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-001954-1A5D-OptimalLowerBoundsForRegularEpisturmianDiophantineExponents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $d>2$, let $X_d$ be the set of regular episturmian words of period $d$. For a word $\\mathbf t\\in X_d$, let $(a_k)_{k\\ge 1}$ be the partial quotients of its directive word. Define\n$$\nK(d)=\\bigl\\{\\operatorname{dio}(\\mathbf t):\\mathbf t\\in X_d,\\ \\limsup_{k\\to\\infty}a_k\\ge 3\\bigr\\}.\n$$\nFind the exact value $L(d)=\\inf K(d)$ as a function of $d$ and prove its optimality. Prove that $\\operatorname{dio}(\\mathbf t)\\ge L(d)$ for every word in this class. For every $\\varepsilon>0$, exhibit or prove the existence of a word in this class with $\\operatorname{dio}(\\mathbf t)<L(d)+\\varepsilon$. The solution must identify the value of $L(d)$ for every $d>2$.",
+          "title": "Optimal lower bounds for Diophantine exponents of regular episturmian words",
+          "value": "Determine the sharp universal lower bound for the Diophantine exponents of regular episturmian words in each period greater than two under the stated partial quotient condition."
+        },
+        "zh": {
+          "statement": "对每个整数 $d>2$，令 $X_d$ 为周期为 $d$ 的规则上斯图姆词的集合。对 $\\mathbf t\\in X_d$，令 $(a_k)_{k\\ge1}$ 为其指令词的部分商序列。定义\n$$\nK(d)=\\bigl\\{\\operatorname{dio}(\\mathbf t):\\mathbf t\\in X_d,\\ \\limsup_{k\\to\\infty}a_k\\ge3\\bigr\\}.\n$$\n求出 $L(d)=\\inf K(d)$ 关于 $d$ 的精确值并证明其最优性。证明该类中的每个词都满足 $\\operatorname{dio}(\\mathbf t)\\ge L(d)$。对任意 $\\varepsilon>0$，构造或证明存在该类中的一个词，使得 $\\operatorname{dio}(\\mathbf t)<L(d)+\\varepsilon$。解答须确定每个 $d>2$ 所对应的 $L(d)$ 的值。",
+          "title": "规则上斯图姆词丢番图指数的最优下界",
+          "value": "在给定的部分商条件下，确定每个大于二的周期所对应的规则上斯图姆词丢番图指数的最优统一下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section Eight, second sentence of Problem Eight dot Five, page forty-six of the third arXiv version.",
+        "path": "README.md",
+        "prior_credit": "Jarkko Peltomäki posed this problem. Theorem Six dot Eight of the same paper proves that each Diophantine exponent in the specified class exceeds two.",
+        "revision": "21f334339c9c94e7e4821850b1797625b4483e24",
+        "sha256": "3151ec4a92b55c3c30d3f695cbb96de6da537e39f6b4088e3b196d6e17cd2401"
+      },
+      "state": "preparing",
+      "target_digest": "968e8e125e244897c430e95575699e9425dd0b7b45c3fd14c5d80303727dc4bc"
+    }
+  }
 }
